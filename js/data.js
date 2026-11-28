@@ -21,17 +21,6 @@ const secondaryExperiences = [
         url: 'https://atlas-fizica.pages.dev',
         displayUrl: 'atlas-fizica.pages.dev',
         image: 'https://atlas-fizica.pages.dev/images/cover.png'
-    },
-    {
-        id: 'Atlas-fizica-secundar',
-        number: '03',
-        title: 'Physics Atlas',
-        category: 'Interactive Physics',
-        description: 'An interactive map for discovering physics. Explore physical principles through a clear interface designed for visual exploration and spatial memory.',
-        status: 'Start exploring',
-        url: 'https://atlas-fizica.pages.dev',
-        displayUrl: 'atlas-fizica.pages.dev',
-        image: 'https://atlas-fizica.pages.dev/images/cover.png'
     }
 ];
 

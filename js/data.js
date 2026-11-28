@@ -34,7 +34,6 @@ const secondaryExperiences = [
         image: 'https://atlas-fizica.pages.dev/images/cover.png'
     }
 ];
-];
 
 // 2. MUTED ACCENT PALETTE (DARK GREEN AS THE DEFAULT)
 const mutedAccents = [
